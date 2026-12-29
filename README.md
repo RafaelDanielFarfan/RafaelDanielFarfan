@@ -95,10 +95,15 @@ I build web products end to end, and the test automation that keeps them reliabl
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <b><a href="https://www.jobapplicator.online/">JobApplicator</a></b> · live<br>
       Tailors an ATS-friendly CV to each job offer. Reads your PDF, shows what changed against your base CV and exports a clean PDF.<br>
-      <sub><img src="https://cdn.simpleicons.org/nextdotjs/8b949e" height="14" width="14" alt="">&nbsp;<code>Next.js</code> <img src="https://cdn.simpleicons.org/typescript/3178C6" height="14" width="14" alt="">&nbsp;<code>TypeScript</code> <img src="https://cdn.simpleicons.org/supabase/3FCF8E" height="14" width="14" alt="">&nbsp;<code>Supabase</code> <img src="https://cdn.simpleicons.org/stripe/635BFF" height="14" width="14" alt="">&nbsp;<code>Stripe</code></sub>
+      <sub><img src="https://cdn.simpleicons.org/nextdotjs/8b949e" height="14" width="14" alt="">&nbsp;<code>Next.js</code> <img src="https://cdn.simpleicons.org/typescript/3178C6" height="14" width="14" alt="">&nbsp;<code>TypeScript</code> <img src="https://cdn.simpleicons.org/supabase/3FCF8E" height="14" width="14" alt="">&nbsp;<code>Supabase</code> <code>Wompi</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/RafaelDanielFarfan/aws-localstack-practice">AWS Order Pipeline</a></b> · practice project<br>
+      Serverless order flow with a queue and dead-letter queue, running locally on LocalStack.<br>
+      <sub><img src="https://cdn.simpleicons.org/python/3776AB" height="14" width="14" alt="">&nbsp;<code>Python</code> <code>Lambda</code> <code>SQS</code> <code>S3</code> <code>LocalStack</code></sub>
     </td>
   </tr>
 </table>
