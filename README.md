@@ -35,7 +35,7 @@ I build web products end to end, and the test automation that keeps them reliabl
   </tr>
   <tr>
     <td width="28%" valign="top"><b>Back end</b></td>
-    <td valign="top"><img src="https://cdn.simpleicons.org/openjdk/ED8B00" height="14" width="14" alt="">&nbsp;<code>Java</code> <img src="https://cdn.simpleicons.org/springboot/6DB33F" height="14" width="14" alt="">&nbsp;<code>Spring Boot</code> <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" height="14" width="14" alt="">&nbsp;<code>Node.js</code> <img src="https://cdn.simpleicons.org/nestjs/E0234E" height="14" width="14" alt="">&nbsp;<code>NestJS</code> <img src="https://cdn.simpleicons.org/python/3776AB" height="14" width="14" alt="">&nbsp;<code>Python</code> <img src="https://cdn.simpleicons.org/django/8b949e" height="14" width="14" alt="">&nbsp;<code>Django</code></td>
+    <td valign="top"><img src="https://cdn.simpleicons.org/openjdk/ED8B00" height="14" width="14" alt="">&nbsp;<code>Java</code> <img src="https://cdn.simpleicons.org/springboot/6DB33F" height="14" width="14" alt="">&nbsp;<code>Spring Boot</code> <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" height="14" width="14" alt="">&nbsp;<code>Node.js</code> <img src="https://cdn.simpleicons.org/nestjs/E0234E" height="14" width="14" alt="">&nbsp;<code>NestJS</code> <img src="https://cdn.simpleicons.org/python/3776AB" height="14" width="14" alt="">&nbsp;<code>Python</code> <img src="https://cdn.simpleicons.org/django/8b949e" height="14" width="14" alt="">&nbsp;<code>Django</code> <img src="https://cdn.simpleicons.org/fastapi/009688" height="14" width="14" alt="">&nbsp;<code>FastAPI</code></td>
   </tr>
   <tr>
     <td width="28%" valign="top"><b>Testing</b></td>
@@ -104,6 +104,13 @@ I build web products end to end, and the test automation that keeps them reliabl
       <b><a href="https://github.com/RafaelDanielFarfan/aws-localstack-practice">AWS Order Pipeline</a></b> · practice project<br>
       Serverless order flow with a queue and dead-letter queue, running locally on LocalStack.<br>
       <sub><img src="https://cdn.simpleicons.org/python/3776AB" height="14" width="14" alt="">&nbsp;<code>Python</code> <code>Lambda</code> <code>SQS</code> <code>S3</code> <code>LocalStack</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <b><a href="https://github.com/RafaelDanielFarfan/prueba_python_back">Implicit Volumes API</a></b> · technical test<br>
+      FastAPI service that calculates the volume of 3D shapes defined by math functions, with JWT authentication, a safe expression parser and a 3D web panel.<br>
+      <sub><img src="https://cdn.simpleicons.org/python/3776AB" height="14" width="14" alt="">&nbsp;<code>Python</code> <img src="https://cdn.simpleicons.org/fastapi/009688" height="14" width="14" alt="">&nbsp;<code>FastAPI</code> <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="14" width="14" alt="">&nbsp;<code>PostgreSQL</code> <code>pytest</code></sub>
     </td>
   </tr>
 </table>
