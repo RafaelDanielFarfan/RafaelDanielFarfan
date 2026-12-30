@@ -60,7 +60,7 @@ I build web products end to end, and the test automation that keeps them reliabl
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/RafaelDanielFarfan/qe-automation-lab">QA Automation Lab</a></b> · <a href="https://rafaeldanielfarfan.github.io/qe-automation-lab/">live</a><br>
+      <b><a href="https://github.com/RafaelDanielFarfan/qe-automation-lab">Automation Lab</a></b> · <a href="https://rafaeldanielfarfan.github.io/qe-automation-lab/">live</a><br>
       Bilingual study platform for Senior Test Automation interviews, with in-browser coding exercises and an AI tutor. Tested end to end with Playwright.<br>
       <sub><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" height="14" width="14" alt="">&nbsp;<code>Playwright</code> <img src="https://cdn.simpleicons.org/typescript/3178C6" height="14" width="14" alt="">&nbsp;<code>TypeScript</code> <code>Pyodide</code></sub>
     </td>
